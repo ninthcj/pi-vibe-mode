@@ -1,0 +1,27 @@
+{
+  "name": "pi-vibe-mode",
+  "version": "0.1.0",
+  "description": "Toggleable supervisor-only (/vibe) mode for Pi that strips direct hands-on tools from the parent session and delegates execution to pi-subagents.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi-coding-agent",
+    "subagents",
+    "coordinator",
+    "supervisor",
+    "vibe"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ninthcj/pi-vibe-mode.git"
+  },
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=1.2.0"
+  }
+}
