@@ -20,6 +20,7 @@ const HANDS_ON_TOOLS = new Set([
   "web_fetch",
   "fetch_content",
   "lens",
+  "codemode",
 ]);
 
 // Companion orchestration tools from pi-subagents to activate immediately in Vibe mode
